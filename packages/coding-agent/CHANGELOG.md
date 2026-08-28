@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Added
+
+- Added Firecrawl `/scrape` as a `providers.fetch` reader backend for the fetch/read URL tool, sitting between Parallel and Jina in the automatic chain. It requires `FIRECRAWL_API_KEY` and honours the existing `FIRECRAWL_BASE_URL` self-hosting override.
+
 ## [18.0.10] - 2026-08-28
 
 ### Added
